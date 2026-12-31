@@ -1,4 +1,4 @@
-#  оператори  JavaScript
+#  оператори JavaScript
 
 
 Запуск у Node.js — `node main.js`.
